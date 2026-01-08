@@ -1,0 +1,6 @@
+streamlit
+numpy
+transformers
+torch
+plotly
+streamlit
